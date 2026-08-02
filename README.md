@@ -35,7 +35,7 @@ Auto-suggestions while typing
 Better handling of empty or irrelevant queries
 Hybrid recommendation system
 ## Live Demo
-![Book_Recommendation System](https://book-recommendation-3-1g0z.onrender.com/recommend)
+https://book-recommendation-3-1g0z.onrender.com/recommend
 ## Author
 Nubula H
 Data Science & Machine Learning Learner
